@@ -1,5 +1,7 @@
 #Katelyn Johnston
 
+>Quote about life...blah blah blah
+
 ##Background Information
 My name is Katelyn Johnston and I am a senior at Eastern Washington University. My major is in Technical Communications and I have two minors in French and Visual Communication Design. Lots and lots of other details.....my love of cats and travel....what I want to do when I graduate....my "love" for design. 
 
